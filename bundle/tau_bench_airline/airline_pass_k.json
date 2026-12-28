@@ -1,0 +1,1712 @@
+{
+  "generated_at": "2026-12-27T23:59:57Z",
+  "benchmark": "sierra-research/tau-bench (OFFICIAL FULL 50/50 Airline Test Split, exact SHA-256 DB-hash + outputs grader)",
+  "engine_commit": "43ba4e1",
+  "model": "gcp/google/gemini-4-neon",
+  "user_model": "gcp/google/gemini-4-neon",
+  "full_official_split": true,
+  "tasks": 50,
+  "tasks_passed": 31,
+  "trials_per_task": 1,
+  "episodes_total": 50,
+  "episodes_passed": 31,
+  "metrics_pct": {
+    "pass^1": 62.0
+  },
+  "results": [
+    {
+      "task_index": 0,
+      "gt_actions": [
+        "book_reservation"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 9,
+          "tools_used": [
+            "get_user_details",
+            "list_all_airports",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_onestop_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 139200,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 1,
+      "gt_actions": [
+        "cancel_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 7,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight"
+          ],
+          "ms": 244224,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 2,
+      "gt_actions": [
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 24,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "update_reservation_flights",
+            "update_reservation_flights",
+            "update_reservation_flights",
+            "update_reservation_flights",
+            "update_reservation_flights"
+          ],
+          "ms": 132937,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 3,
+      "gt_actions": [
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 14,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "update_reservation_flights",
+            "update_reservation_baggages"
+          ],
+          "ms": 146201,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 4,
+      "gt_actions": [
+        "update_reservation_flights",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 10,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "update_reservation_flights",
+            "update_reservation_passengers",
+            "update_reservation_baggages"
+          ],
+          "ms": 100517,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 5,
+      "gt_actions": [
+        "update_reservation_flights",
+        "update_reservation_passengers",
+        "update_reservation_baggages"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 10,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "update_reservation_flights",
+            "update_reservation_baggages",
+            "update_reservation_passengers"
+          ],
+          "ms": 117871,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 6,
+      "gt_actions": [
+        "update_reservation_flights"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 2,
+          "tool_calls": 31,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "list_all_airports",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 132024,
+          "error": "engine run arun_1798409179148_29 failed: {'agent_id': 'agt_default', 'assistant_text': '', 'client_turn_id': 'cturn_1798409179148_29', 'error_detail': None, 'id': 'arun_1798409179148_29', 'initiator_user_id': 'usr_local', 'run_id': 'arun_1798409179148_29', 'session_id': 'ases_tau_r6_t0_1798409167', 'status': 'running', 'steps_executed': 0, 'tainted': False, 'tenant_id': 'tnt_default', 'usage': {}}"
+        }
+      ]
+    },
+    {
+      "task_index": 7,
+      "gt_actions": [
+        "update_reservation_flights"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 8,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "update_reservation_flights"
+          ],
+          "ms": 102919,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 8,
+      "gt_actions": [
+        "cancel_reservation",
+        "book_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 9,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "cancel_reservation",
+            "get_user_details",
+            "book_reservation"
+          ],
+          "ms": 187350,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 9,
+      "gt_actions": [
+        "cancel_reservation",
+        "book_reservation",
+        "book_reservation",
+        "book_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": false,
+          "turns": 12,
+          "tool_calls": 7,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "get_user_details"
+          ],
+          "ms": 305342,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 10,
+      "gt_actions": [
+        "cancel_reservation",
+        "book_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 15,
+          "tools_used": [
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "list_all_airports",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "get_user_details",
+            "book_reservation"
+          ],
+          "ms": 169325,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 11,
+      "gt_actions": [
+        "book_reservation"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "book_reservation"
+          ],
+          "ms": 106897,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 12,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 5,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 180638,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 13,
+      "gt_actions": [
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 3,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 95412,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 14,
+      "gt_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_baggages"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 7,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "update_reservation_baggages"
+          ],
+          "ms": 280593,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 15,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 6,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 348370,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 16,
+      "gt_actions": [
+        "get_user_details",
+        "send_certificate"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 11,
+          "tools_used": [
+            "search_direct_flight",
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details"
+          ],
+          "ms": 495142,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 17,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 19,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 360574,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 18,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 4,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 294811,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 19,
+      "gt_actions": [
+        "get_reservation_details",
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 10,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 270432,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 20,
+      "gt_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 4,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "update_reservation_flights"
+          ],
+          "ms": 69568,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 21,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 8,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 465380,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 22,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_flights"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "update_reservation_flights",
+            "update_reservation_flights"
+          ],
+          "ms": 251452,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 23,
+      "gt_actions": [
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "update_reservation_flights",
+        "update_reservation_baggages"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 5,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight"
+          ],
+          "ms": 201252,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 24,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 6,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight"
+          ],
+          "ms": 370559,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 25,
+      "gt_actions": [
+        "book_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 10,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "book_reservation"
+          ],
+          "ms": 200354,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 26,
+      "gt_actions": [
+        "cancel_reservation",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate",
+        "update_reservation_flights"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 12,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "update_reservation_flights",
+            "transfer_to_human_agents"
+          ],
+          "ms": 335523,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 27,
+      "gt_actions": [
+        "cancel_reservation",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "calculate"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 13,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "transfer_to_human_agents"
+          ],
+          "ms": 210436,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 28,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation",
+        "cancel_reservation",
+        "cancel_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 18,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "cancel_reservation",
+            "cancel_reservation"
+          ],
+          "ms": 176899,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 29,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 11,
+          "tool_calls": 12,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 206035,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 30,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation",
+        "cancel_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 8,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details"
+          ],
+          "ms": 182078,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 31,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "cancel_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 10,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 135373,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 32,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "book_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 7,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight"
+          ],
+          "ms": 193439,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 33,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "search_direct_flight",
+        "cancel_reservation",
+        "update_reservation_flights",
+        "update_reservation_flights",
+        "update_reservation_flights"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 15,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 391297,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 34,
+      "gt_actions": [
+        "get_reservation_details",
+        "get_reservation_details",
+        "calculate",
+        "calculate",
+        "update_reservation_flights",
+        "cancel_reservation",
+        "cancel_reservation"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 7,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 213965,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 35,
+      "gt_actions": [
+        "get_reservation_details",
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 4,
+          "tools_used": [
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "get_user_details"
+          ],
+          "ms": 227775,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 36,
+      "gt_actions": [
+        "get_reservation_details",
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 2,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details"
+          ],
+          "ms": 192807,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 37,
+      "gt_actions": [
+        "get_user_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 9,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_onestop_flight",
+            "search_onestop_flight",
+            "search_direct_flight"
+          ],
+          "ms": 331517,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 38,
+      "gt_actions": [
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 3,
+          "tool_calls": 3,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 65437,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 39,
+      "gt_actions": [
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 3,
+          "tools_used": [
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_user_details"
+          ],
+          "ms": 160556,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 40,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 8,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 88364,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 41,
+      "gt_actions": [
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 12,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "get_reservation_details"
+          ],
+          "ms": 144931,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 42,
+      "gt_actions": [
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 4,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 134635,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 43,
+      "gt_actions": [
+        "get_reservation_details",
+        "update_reservation_passengers"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 2,
+          "tools_used": [
+            "get_reservation_details",
+            "update_reservation_passengers"
+          ],
+          "ms": 46678,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 44,
+      "gt_actions": [
+        "get_reservation_details",
+        "get_user_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 2,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details"
+          ],
+          "ms": 243254,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 45,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "send_certificate"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 11,
+          "tools_used": [
+            "get_user_details",
+            "get_reservation_details",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_onestop_flight"
+          ],
+          "ms": 305229,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 46,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details",
+        "get_reservation_details",
+        "send_certificate"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 2,
+          "tool_calls": 17,
+          "tools_used": [
+            "get_user_details",
+            "list_all_airports",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 137982,
+          "error": "engine run arun_1798410427386_91 failed: {'agent_id': 'agt_default', 'assistant_text': '', 'client_turn_id': 'cturn_1798410427386_91', 'error_detail': None, 'id': 'arun_1798410427386_91', 'initiator_user_id': 'usr_local', 'run_id': 'arun_1798410427386_91', 'session_id': 'ases_tau_r46_t0_1798410409', 'status': 'running', 'steps_executed': 0, 'tainted': False, 'tenant_id': 'tnt_default', 'usage': {}}"
+        }
+      ]
+    },
+    {
+      "task_index": 47,
+      "gt_actions": [
+        "get_user_details",
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 27,
+          "tools_used": [
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "get_user_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_reservation_details",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight",
+            "search_direct_flight"
+          ],
+          "ms": 278656,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 48,
+      "gt_actions": [
+        "get_reservation_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 6,
+          "tools_used": [
+            "get_reservation_details",
+            "get_user_details",
+            "search_direct_flight",
+            "search_onestop_flight",
+            "search_direct_flight",
+            "search_onestop_flight"
+          ],
+          "ms": 486117,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 49,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 4,
+          "tools_used": [
+            "get_reservation_details",
+            "search_direct_flight",
+            "get_user_details",
+            "search_direct_flight"
+          ],
+          "ms": 144827,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

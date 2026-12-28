@@ -1,0 +1,8 @@
+{"task_id": "c7afe00869f98cf363fd83677ac41757ed5e57f03eacc3d1304feb0a92084bd1", "model_answer": "Glass Onion: A Knives Out Mystery", "exact_match": true, "token_f1": 1.0, "output_tokens": 5144}
+{"task_id": "8fa42360185068216f2919935148d4e1ad28ddc18da0abd0f4bb0b6b6f84b127", "model_answer": "VGT", "exact_match": true, "token_f1": 1.0, "output_tokens": 766}
+{"task_id": "3af8028c2a59e28ca88baff0e6d91f2a9f170c5ef91003f1c8406755a2760ad4", "model_answer": "Oko, Thief of Crowns", "exact_match": true, "token_f1": 1.0, "output_tokens": 3178}
+{"task_id": "fb9ba3ab6a13d0adc677f993e90d54914a5cdf211305a1bba6bf16ec4ccb9b7c", "model_answer": "LinkedIn", "exact_match": true, "token_f1": 1.0, "output_tokens": 522}
+{"task_id": "52f7224e9c79431e7926afe317782711a0028750693e7456cde22ef6f4bd8bd5", "model_answer": "Nosferatu the Vampyre", "exact_match": true, "token_f1": 1.0, "output_tokens": 5365}
+{"task_id": "99da66d8af02491f98b98c56b26c709e773b5a2ad945fb280375951ba600de09", "model_answer": "$405", "exact_match": false, "token_f1": 0.0, "output_tokens": 19175}
+{"task_id": "55f4258484c5b398956133128a50462a767da211f8f72aa5ac5bbffb9bcbba1a", "model_answer": "CSI: Cyber", "exact_match": true, "token_f1": 1.0, "output_tokens": 4304}
+{"task_id": "4dbedc5e1a0205e14b7ff3ba89bce3060dab15d0ada3b7e1351a6f2aa8287aec", "model_answer": "$75", "exact_match": false, "token_f1": 0.0, "output_tokens": 8048}

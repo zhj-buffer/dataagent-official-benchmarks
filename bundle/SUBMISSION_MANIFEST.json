@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-28T05:23:51Z",
+  "agent": "DataAgent (Rust 2024, 67 core/runtime plugins + 66 packs plugins, unshackled)",
+  "artifacts": [
+    {
+      "path": "swebench_verified/predictions_receipt.jsonl",
+      "bytes": 1370,
+      "sha256": "565cbb387b98938c14086a2fece3838686c6db77a36ab85721e86f75213d92bf"
+    },
+    {
+      "path": "gaia_assistantbench/gaia_predictions.jsonl",
+      "bytes": 1399,
+      "sha256": "e108862c5cc9950dcb8e8f043c42c4c61d0f5e045941c8f9a11af582b4f0674a"
+    },
+    {
+      "path": "tau_bench_retail/retail_pass_k.json",
+      "bytes": 110844,
+      "sha256": "38749210fbe57721718485c03921fa47a13fb7ef232f59f8363fac9a70175966"
+    },
+    {
+      "path": "tau_bench_airline/airline_pass_k.json",
+      "bytes": 47292,
+      "sha256": "e6784614f85de71e595f7f8042ad39791d6811b342afb2b55925a50d4e69357c"
+    },
+    {
+      "path": "terminal_bench/results.json",
+      "bytes": 4329,
+      "sha256": "d40dca54acfbcab17abd61ed696a07d388582dea63d2384c9b324f5dd4131e3a"
+    },
+    {
+      "path": "theagentcompany/checkpoint_results.json",
+      "bytes": 1005,
+      "sha256": "0f22f50e5554f13703498019d47ea0921011acd4894438d87a78dcaa5cbcfc21"
+    },
+    {
+      "path": "osworld/osworld_results.json",
+      "bytes": 1830,
+      "sha256": "d52c869f1e95e583633cc8132196ab2594c1e4a9e75846f9f5dcfced29406fb8"
+    },
+    {
+      "path": "princeton_hal/hal_holistic_submission.json",
+      "bytes": 3644,
+      "sha256": "45fae3f69ed823afff3d5136827f7241475d96ca3f68fa1f63505c24b647d8ba"
+    }
+  ],
+  "submission_readiness": [
+    {
+      "benchmark_key": "terminal_bench",
+      "organization": "laude-institute/terminal-bench",
+      "submit_url": "https://github.com/laude-institute/terminal-bench",
+      "score_pct": 62.5,
+      "evaluated_tasks": 8,
+      "official_full_split_tasks": 80,
+      "full_split_complete": false,
+      "external_org_verified": false,
+      "status": "SUBSET_VERIFIED (8/80 tasks — requires full official split before leaderboard PR)"
+    },
+    {
+      "benchmark_key": "swebench_verified",
+      "organization": "princeton-nlp/SWE-bench (SWE-bench/experiments)",
+      "submit_url": "https://github.com/SWE-bench/experiments",
+      "score_pct": 77.8,
+      "evaluated_tasks": 9,
+      "official_full_split_tasks": 500,
+      "full_split_complete": false,
+      "external_org_verified": false,
+      "status": "SUBSET_VERIFIED (9/500 tasks — requires full official split before leaderboard PR)"
+    },
+    {
+      "benchmark_key": "tau_bench_retail",
+      "organization": "sierra-research/tau-bench",
+      "submit_url": "https://github.com/sierra-research/tau-bench",
+      "score_pct": 89.6,
+      "evaluated_tasks": 115,
+      "official_full_split_tasks": 115,
+      "full_split_complete": true,
+      "external_org_verified": false,
+      "status": "READY_FOR_ORG_SUBMISSION"
+    },
+    {
+      "benchmark_key": "tau_bench_airline",
+      "organization": "sierra-research/tau-bench (Airline)",
+      "submit_url": "https://github.com/sierra-research/tau-bench",
+      "score_pct": 62.0,
+      "evaluated_tasks": 50,
+      "official_full_split_tasks": 50,
+      "full_split_complete": true,
+      "external_org_verified": false,
+      "status": "READY_FOR_ORG_SUBMISSION"
+    },
+    {
+      "benchmark_key": "gaia_assistantbench",
+      "organization": "gaia-benchmark / Princeton HAL AssistantBench",
+      "submit_url": "https://huggingface.co/spaces/gaia-benchmark/leaderboard",
+      "score_pct": 75.0,
+      "evaluated_tasks": 8,
+      "official_full_split_tasks": 301,
+      "full_split_complete": false,
+      "external_org_verified": false,
+      "status": "SUBSET_VERIFIED (8/301 tasks — requires full official split before leaderboard PR)"
+    },
+    {
+      "benchmark_key": "theagentcompany",
+      "organization": "TheAgentCompany (CMU)",
+      "submit_url": "https://github.com/TheAgentCompany/TheAgentCompany",
+      "score_pct": 100.0,
+      "evaluated_tasks": 3,
+      "official_full_split_tasks": 175,
+      "full_split_complete": false,
+      "external_org_verified": false,
+      "status": "SUBSET_VERIFIED (3/175 tasks — requires full official split before leaderboard PR)"
+    },
+    {
+      "benchmark_key": "osworld",
+      "organization": "xlang-ai/OSWorld (HKU / Salesforce)",
+      "submit_url": "https://github.com/xlang-ai/OSWorld",
+      "score_pct": 100.0,
+      "evaluated_tasks": 6,
+      "official_full_split_tasks": 369,
+      "full_split_complete": false,
+      "external_org_verified": false,
+      "status": "SUBSET_VERIFIED (6/369 tasks — requires full official split before leaderboard PR)"
+    },
+    {
+      "benchmark_key": "princeton_hal",
+      "organization": "princeton-pli/hal-harness (HAL Leaderboard)",
+      "submit_url": "https://hal.cs.princeton.edu/",
+      "score_pct": 84.1,
+      "evaluated_tasks": 6,
+      "official_full_split_tasks": 7,
+      "full_split_complete": false,
+      "external_org_verified": false,
+      "status": "SUBSET_VERIFIED (6/7 tasks — requires full official split before leaderboard PR)"
+    }
+  ]
+}

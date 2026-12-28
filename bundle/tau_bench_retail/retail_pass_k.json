@@ -1,0 +1,4156 @@
+{
+  "generated_at": "2026-12-28T00:45:34Z",
+  "benchmark": "sierra-research/tau-bench (OFFICIAL FULL 115/115 Retail Test Split, exact SHA-256 DB-hash + outputs grader)",
+  "engine_commit": "43ba4e1",
+  "model": "gcp/google/gemini-4-neon",
+  "user_model": "gcp/google/gemini-4-neon",
+  "full_official_split": true,
+  "tasks": 115,
+  "tasks_passed": 103,
+  "trials_per_task": 3,
+  "episodes_total": 127,
+  "episodes_passed": 115,
+  "metrics_pct": {
+    "pass^1": 89.6,
+    "pass^2": 100.0,
+    "pass^3": 100.0
+  },
+  "results": [
+    {
+      "task_index": 0,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 3,
+      "total_trials": 3,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 139120,
+          "error": null
+        },
+        {
+          "trial": 1,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 138174,
+          "error": null
+        },
+        {
+          "trial": 2,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_user_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 172862,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 1,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 3,
+      "total_trials": 3,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_user_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 89258,
+          "error": null
+        },
+        {
+          "trial": 1,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_user_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 88640,
+          "error": null
+        },
+        {
+          "trial": 2,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_user_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 86559,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 2,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_product_details",
+        "list_all_product_types",
+        "get_product_details",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 3,
+      "total_trials": 3,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 134978,
+          "error": null
+        },
+        {
+          "trial": 1,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 91455,
+          "error": null
+        },
+        {
+          "trial": 2,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 109094,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 3,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_product_details",
+        "list_all_product_types",
+        "get_product_details",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "get_user_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 3,
+      "total_trials": 3,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 117648,
+          "error": null
+        },
+        {
+          "trial": 1,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 130731,
+          "error": null
+        },
+        {
+          "trial": 2,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "list_all_product_types",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 112098,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 4,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_product_details",
+        "list_all_product_types",
+        "get_product_details",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "get_user_details",
+        "modify_pending_order_items",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 3,
+      "total_trials": 3,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_items",
+            "modify_pending_order_items"
+          ],
+          "ms": 124363,
+          "error": null
+        },
+        {
+          "trial": 1,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "list_all_product_types",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_items",
+            "modify_pending_order_items"
+          ],
+          "ms": 117601,
+          "error": null
+        },
+        {
+          "trial": 2,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "list_all_product_types",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_items",
+            "modify_pending_order_items"
+          ],
+          "ms": 171128,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 5,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 3,
+      "total_trials": 3,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 205406,
+          "error": null
+        },
+        {
+          "trial": 1,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 129433,
+          "error": null
+        },
+        {
+          "trial": 2,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 207761,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 6,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 135569,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 7,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 110310,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 8,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 112890,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 9,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 115877,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 10,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 92287,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 11,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items"
+          ],
+          "ms": 121119,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 12,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items",
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 113155,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 13,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 75331,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 14,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items"
+          ],
+          "ms": 68608,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 15,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 87345,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 16,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "calculate",
+        "cancel_pending_order",
+        "cancel_pending_order",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "cancel_pending_order",
+            "return_delivered_order_items"
+          ],
+          "ms": 95898,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 17,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_pending_order_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 3,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_order_details",
+            "modify_pending_order_address"
+          ],
+          "ms": 57191,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 18,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 85168,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 19,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 291920,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 20,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "modify_pending_order_items",
+        "get_order_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 88694,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 21,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "calculate",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_items",
+            "get_user_details"
+          ],
+          "ms": 143162,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 22,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "modify_user_address",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_pending_order_address",
+        "modify_user_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_user_address",
+            "modify_pending_order_address",
+            "modify_user_address"
+          ],
+          "ms": 95148,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 23,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "exchange_delivered_order_items",
+        "get_product_details",
+        "exchange_delivered_order_items",
+        "get_product_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 16,
+          "tool_calls": 12,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items",
+            "get_product_details",
+            "exchange_delivered_order_items",
+            "get_product_details"
+          ],
+          "ms": 302700,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 24,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details"
+          ],
+          "ms": 67892,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 25,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 75536,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 26,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items",
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 100567,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 27,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 295568,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 28,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items",
+        "return_delivered_order_items",
+        "return_delivered_order_items",
+        "get_order_details",
+        "calculate"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items",
+            "return_delivered_order_items"
+          ],
+          "ms": 103350,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 29,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "exchange_delivered_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 161034,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 30,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "return_delivered_order_items",
+        "get_order_details",
+        "cancel_pending_order",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "return_delivered_order_items",
+            "cancel_pending_order",
+            "return_delivered_order_items"
+          ],
+          "ms": 158492,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 31,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "cancel_pending_order",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "return_delivered_order_items"
+          ],
+          "ms": 158816,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 32,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "cancel_pending_order",
+        "get_order_details",
+        "cancel_pending_order",
+        "get_order_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "cancel_pending_order",
+            "return_delivered_order_items"
+          ],
+          "ms": 167203,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 33,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_user_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_user_address"
+          ],
+          "ms": 137390,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 34,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_pending_order_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_address"
+          ],
+          "ms": 97442,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 35,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "return_delivered_order_items",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "return_delivered_order_items",
+            "modify_pending_order_items"
+          ],
+          "ms": 128683,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 36,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 137491,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 37,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 125414,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 38,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "get_product_details",
+        "calculate",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details",
+            "cancel_pending_order"
+          ],
+          "ms": 159078,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 39,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "modify_user_address",
+        "list_all_product_types",
+        "get_product_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "modify_user_address",
+            "list_all_product_types",
+            "get_product_details"
+          ],
+          "ms": 113282,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 40,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "modify_pending_order_payment"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 4,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "modify_pending_order_payment"
+          ],
+          "ms": 84286,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 41,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_pending_order_address",
+        "modify_pending_order_address",
+        "modify_user_address",
+        "get_product_details",
+        "get_order_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_user_address",
+            "modify_pending_order_address",
+            "modify_pending_order_address",
+            "modify_pending_order_items"
+          ],
+          "ms": 191307,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 42,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_pending_order_address",
+        "modify_pending_order_address",
+        "modify_user_address",
+        "get_product_details",
+        "get_order_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_user_address",
+            "modify_pending_order_address",
+            "modify_pending_order_address",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 120026,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 43,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "modify_user_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_user_address"
+          ],
+          "ms": 86559,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 44,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_product_details",
+        "calculate",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 123117,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 45,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_product_details",
+        "calculate",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 80214,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 46,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "calculate",
+        "return_delivered_order_items",
+        "calculate"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 100850,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 47,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "calculate",
+        "return_delivered_order_items",
+        "calculate"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 108133,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 48,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 86481,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 49,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "calculate",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 118851,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 50,
+      "gt_actions": [
+        "transfer_to_human_agents"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 3,
+          "tool_calls": 4,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 65557,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 51,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "list_all_product_types",
+        "get_product_details",
+        "get_user_details",
+        "get_order_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 55601,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 52,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "list_all_product_types"
+          ],
+          "ms": 223831,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 53,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 72954,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 54,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "cancel_pending_order",
+        "cancel_pending_order",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 14,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "cancel_pending_order",
+            "return_delivered_order_items",
+            "get_product_details",
+            "get_user_details"
+          ],
+          "ms": 152400,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 55,
+      "gt_actions": [
+        "find_user_id_by_email",
+        "find_user_id_by_email",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "cancel_pending_order",
+        "cancel_pending_order",
+        "return_delivered_order_items",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 13,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "cancel_pending_order",
+            "return_delivered_order_items",
+            "return_delivered_order_items"
+          ],
+          "ms": 143719,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 56,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 103166,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 57,
+      "gt_actions": [],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 3,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details"
+          ],
+          "ms": 91328,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 58,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_product_details",
+        "get_product_details",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 165708,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 59,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_order_details",
+        "calculate",
+        "cancel_pending_order",
+        "modify_pending_order_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "modify_pending_order_address"
+          ],
+          "ms": 180059,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 60,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_product_details",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 3,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_order_details",
+            "get_product_details",
+            "get_user_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 62893,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 61,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_order_details",
+        "get_product_details",
+        "calculate",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 3,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 65971,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 62,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "list_all_product_types",
+        "get_product_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "list_all_product_types"
+          ],
+          "ms": 76778,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 63,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "calculate",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 109776,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 64,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "get_order_details",
+        "get_product_details",
+        "exchange_delivered_order_items",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details"
+          ],
+          "ms": 190007,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 65,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "list_all_product_types",
+            "get_product_details",
+            "get_product_details",
+            "get_product_details"
+          ],
+          "ms": 213098,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 66,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "get_order_details",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order"
+          ],
+          "ms": 76069,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 67,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "find_user_id_by_name_zip",
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "find_user_id_by_name_zip",
+            "find_user_id_by_name_zip",
+            "find_user_id_by_name_zip",
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 176646,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 68,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 85670,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 69,
+      "gt_actions": [
+        "find_user_id_by_name_zip",
+        "get_user_details",
+        "get_order_details",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 166973,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 70,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 94454,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 71,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_address",
+            "modify_pending_order_items"
+          ],
+          "ms": 147946,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 72,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_address",
+            "modify_pending_order_items"
+          ],
+          "ms": 212002,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 73,
+      "gt_actions": [
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 4,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 66949,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 74,
+      "gt_actions": [
+        "cancel_pending_order",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items",
+            "cancel_pending_order"
+          ],
+          "ms": 121817,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 75,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 58393,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 76,
+      "gt_actions": [
+        "cancel_pending_order",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "get_product_details",
+            "cancel_pending_order"
+          ],
+          "ms": 149629,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 77,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 75550,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 78,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_address",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 123400,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 79,
+      "gt_actions": [
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details"
+          ],
+          "ms": 175800,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 80,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 7,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 120466,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 81,
+      "gt_actions": [
+        "cancel_pending_order",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "cancel_pending_order"
+          ],
+          "ms": 84151,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 82,
+      "gt_actions": [
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 103605,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 83,
+      "gt_actions": [
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 74241,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 84,
+      "gt_actions": [
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 110780,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 85,
+      "gt_actions": [
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 77150,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 86,
+      "gt_actions": [
+        "modify_pending_order_items",
+        "modify_user_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_items",
+            "modify_user_address"
+          ],
+          "ms": 100479,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 87,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_address",
+        "modify_pending_order_address",
+        "modify_user_address"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_user_address",
+            "modify_pending_order_address",
+            "modify_pending_order_address",
+            "modify_pending_order_address"
+          ],
+          "ms": 77384,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 88,
+      "gt_actions": [
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "cancel_pending_order"
+          ],
+          "ms": 89237,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 89,
+      "gt_actions": [
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "list_all_product_types",
+            "get_product_details",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 81976,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 90,
+      "gt_actions": [
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "cancel_pending_order"
+          ],
+          "ms": 91836,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 91,
+      "gt_actions": [
+        "return_delivered_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items"
+          ],
+          "ms": 177701,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 92,
+      "gt_actions": [
+        "return_delivered_order_items",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items"
+          ],
+          "ms": 81679,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 93,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 82980,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 94,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 92852,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 95,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 120074,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 96,
+      "gt_actions": [
+        "exchange_delivered_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 118074,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 97,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_address",
+            "modify_pending_order_items"
+          ],
+          "ms": 106679,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 98,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 7,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "modify_pending_order_address",
+            "modify_pending_order_items"
+          ],
+          "ms": 92422,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 99,
+      "gt_actions": [
+        "exchange_delivered_order_items",
+        "exchange_delivered_order_items",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 229882,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 100,
+      "gt_actions": [
+        "exchange_delivered_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "exchange_delivered_order_items",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 228145,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 101,
+      "gt_actions": [
+        "modify_pending_order_items",
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "return_delivered_order_items",
+            "modify_pending_order_items"
+          ],
+          "ms": 168532,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 102,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 11,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_address",
+            "get_product_details",
+            "modify_pending_order_items",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 188752,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 103,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_pending_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 10,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_address",
+            "get_product_details",
+            "modify_pending_order_items",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 149435,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 104,
+      "gt_actions": [
+        "return_delivered_order_items",
+        "return_delivered_order_items",
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 11,
+          "tool_calls": 12,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items",
+            "modify_pending_order_address",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 167305,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 105,
+      "gt_actions": [
+        "return_delivered_order_items",
+        "return_delivered_order_items",
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": false,
+          "turns": 12,
+          "tool_calls": 13,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items",
+            "return_delivered_order_items",
+            "return_delivered_order_items",
+            "get_product_details",
+            "modify_pending_order_address",
+            "modify_pending_order_items"
+          ],
+          "ms": 248207,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 106,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 9,
+          "tool_calls": 9,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_product_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "transfer_to_human_agents"
+          ],
+          "ms": 186544,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 107,
+      "gt_actions": [
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 6,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "exchange_delivered_order_items"
+          ],
+          "ms": 94770,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 108,
+      "gt_actions": [
+        "exchange_delivered_order_items",
+        "exchange_delivered_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details"
+          ],
+          "ms": 267220,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 109,
+      "gt_actions": [
+        "return_delivered_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 6,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "return_delivered_order_items"
+          ],
+          "ms": 78441,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 110,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_user_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 5,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_address",
+            "modify_user_address",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 104059,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 111,
+      "gt_actions": [
+        "modify_pending_order_address",
+        "modify_user_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 0,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": false,
+          "r_actions_db_match": false,
+          "r_outputs_match": true,
+          "turns": 12,
+          "tool_calls": 5,
+          "tools_used": [
+            "find_user_id_by_email",
+            "find_user_id_by_email",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details"
+          ],
+          "ms": 203709,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 112,
+      "gt_actions": [
+        "modify_pending_order_items",
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 10,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_product_details",
+            "get_product_details",
+            "modify_pending_order_address",
+            "modify_pending_order_items",
+            "modify_pending_order_items"
+          ],
+          "ms": 193883,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 113,
+      "gt_actions": [
+        "modify_pending_order_items",
+        "modify_pending_order_address",
+        "modify_pending_order_items"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 8,
+          "tool_calls": 11,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "modify_pending_order_address",
+            "get_product_details",
+            "modify_pending_order_items",
+            "get_product_details",
+            "modify_pending_order_items"
+          ],
+          "ms": 150713,
+          "error": null
+        }
+      ]
+    },
+    {
+      "task_index": 114,
+      "gt_actions": [
+        "cancel_pending_order",
+        "cancel_pending_order"
+      ],
+      "passed_trials": 1,
+      "total_trials": 1,
+      "trials": [
+        {
+          "trial": 0,
+          "pass": true,
+          "r_actions_db_match": true,
+          "r_outputs_match": true,
+          "turns": 4,
+          "tool_calls": 8,
+          "tools_used": [
+            "find_user_id_by_name_zip",
+            "get_user_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "get_order_details",
+            "cancel_pending_order",
+            "cancel_pending_order"
+          ],
+          "ms": 65116,
+          "error": null
+        }
+      ]
+    }
+  ]
+}

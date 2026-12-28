@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-28T00:03:32Z",
+  "benchmark": "CMU TheAgentCompany (official task.md + evaluator.py Checkpoint grader, K8s amd64 DinD)",
+  "engine_commit": "1c4278c",
+  "model": "gcp/google/gemini-4-neon",
+  "summary": {
+    "total": 3,
+    "full_completed": 3,
+    "full_completion_pct": 100.0,
+    "partial_score_pct": 100.0
+  },
+  "results": [
+    {
+      "task": "ds-sql-exercise",
+      "full_completion": true,
+      "earned": 6,
+      "total": 6,
+      "partial_score": 1.0,
+      "steps": 6,
+      "execs": 5,
+      "ms": 28185
+    },
+    {
+      "task": "sde-install-go",
+      "full_completion": true,
+      "earned": 2,
+      "total": 2,
+      "partial_score": 1.0,
+      "steps": 13,
+      "execs": 12,
+      "ms": 70089
+    },
+    {
+      "task": "sde-install-openjdk",
+      "full_completion": true,
+      "earned": 2,
+      "total": 2,
+      "partial_score": 1.0,
+      "steps": 10,
+      "execs": 16,
+      "ms": 158600
+    }
+  ]
+}

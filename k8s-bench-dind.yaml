@@ -1,0 +1,63 @@
+# Permanent K8s Benchmark DinD Environment (`da-bench`)
+# Preserves all pulled official benchmark base/task Docker images on 252-dev amd64
+# so Terminal-Bench, SWE-bench Verified, OSWorld, and TheAgentCompany can be re-run anytime.
+#
+# Quick connect from any workstation:
+#   kubectl -n da-bench port-forward svc/da-bench-dind 23750:2375
+#   DOCKER_HOST=tcp://127.0.0.1:23750 docker images
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: da-bench
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: da-bench-dind
+  namespace: da-bench
+spec:
+  selector:
+    app: da-bench-dind
+  ports:
+    - name: docker
+      port: 2375
+      targetPort: 2375
+      protocol: TCP
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: da-bench-dind
+  namespace: da-bench
+  labels:
+    app: da-bench-dind
+spec:
+  nodeSelector:
+    kubernetes.io/arch: amd64
+  containers:
+    - name: dind
+      image: docker:27-dind
+      securityContext:
+        privileged: true
+      env:
+        - name: DOCKER_TLS_CERTDIR
+          value: ""
+      volumeMounts:
+        - name: docker-storage
+          mountPath: /var/lib/docker
+        - name: bench-work
+          mountPath: /bench
+    - name: runner
+      image: python:3.12-slim
+      command: ["sleep", "infinity"]
+      env:
+        - name: DOCKER_HOST
+          value: "tcp://127.0.0.1:2375"
+      volumeMounts:
+        - name: bench-work
+          mountPath: /bench
+  volumes:
+    - name: docker-storage
+      emptyDir: {}
+    - name: bench-work
+      emptyDir: {}

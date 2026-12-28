@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-27T14:57:56.688Z",
+  "benchmark": "laude-institute/terminal-bench (official Docker + pytest)",
+  "model": "gcp/google/gemini-4-neon",
+  "summary": {
+    "total": 8,
+    "passed": 5,
+    "accuracy_pct": 62.5
+  },
+  "results": [
+    {
+      "task": "broken-python",
+      "difficulty": "easy",
+      "category": "software-engineering",
+      "pass": true,
+      "ms": 105088,
+      "steps": 13,
+      "container_exec_calls": 12,
+      "run_status": "completed",
+      "grader_tail": "==================================== PASSES ==================================== | =========================== short test summary info ============================ | PASSED ../tests/test_outputs.py::test_pip_installed | PASSED ../tests/test_outputs.py::test_pi"
+    },
+    {
+      "task": "analyze-access-logs",
+      "difficulty": "easy",
+      "category": "data-science",
+      "pass": false,
+      "ms": 164630,
+      "steps": 5,
+      "container_exec_calls": 4,
+      "run_status": "completed",
+      "grader_tail": "Get:12 http://ports.ubuntu.com/ubuntu-ports noble-updates/restricted arm64 Packages [3893 kB] | Get:13 http://ports.ubuntu.com/ubuntu-ports noble-backports/multiverse arm64 Packages [669 B] | Get:14 http://ports.ubuntu.com/ubuntu-ports noble-backports/main arm"
+    },
+    {
+      "task": "bank-trans-filter",
+      "difficulty": "easy",
+      "category": "data-science",
+      "pass": false,
+      "ms": 61039,
+      "error": "Command failed: docker build -q -t da-tb-bank-trans-filter:latest /tmp/da-official-bench/terminal-bench/original-tasks/bank-trans-filter\nDockerfile:6\n--------------------\n   4 |     \n   5 |     # Install system dependencies\n   6 | >>> FROM python:3.13-slim-bookworm\n   7 |     \n   8 |     RUN apt-get"
+    },
+    {
+      "task": "assign-seats",
+      "difficulty": "easy",
+      "category": "algorithms",
+      "pass": true,
+      "ms": 77808,
+      "steps": 9,
+      "container_exec_calls": 8,
+      "run_status": "completed",
+      "grader_tail": "==================================== PASSES ==================================== | =========================== short test summary info ============================ | PASSED ../tests/test_outputs.py::test_results_file_exists | PASSED ../tests/test_outputs.py::t"
+    },
+    {
+      "task": "ancient-puzzle",
+      "difficulty": "easy",
+      "category": "file-operations",
+      "pass": false,
+      "ms": 152741,
+      "steps": 16,
+      "container_exec_calls": 15,
+      "run_status": "completed",
+      "grader_tail": " + iniconfig==2.3.1 |  + packaging==26.4 |  + pluggy==1.7.0 |  + pygments==2.21.1 |  + pytest==8.4.1"
+    },
+    {
+      "task": "catch-me-if-you-can",
+      "difficulty": "easy",
+      "category": "security",
+      "pass": true,
+      "ms": 86527,
+      "steps": 9,
+      "container_exec_calls": 8,
+      "run_status": "completed",
+      "grader_tail": "----------------------------- Captured stdout call ----------------------------- | Read answer from answer.txt:  Do you really think you caught me? | =========================== short test summary info ============================ | PASSED ../tests/test_output"
+    },
+    {
+      "task": "acl-permissions-inheritance",
+      "difficulty": "medium",
+      "category": "system-administration",
+      "pass": true,
+      "ms": 118948,
+      "steps": 6,
+      "container_exec_calls": 5,
+      "run_status": "completed",
+      "grader_tail": "PASSED ../tests/test_outputs.py::test_subdirectory_inheritance | PASSED ../tests/test_outputs.py::test_outside_users_denied_access | PASSED ../tests/test_outputs.py::test_file_permissions_inheritance | PASSED ../tests/test_outputs.py::test_execute_permissions_"
+    },
+    {
+      "task": "cancel-async-tasks",
+      "difficulty": "hard",
+      "category": "software-engineering",
+      "pass": true,
+      "ms": 214464,
+      "steps": 0,
+      "container_exec_calls": 20,
+      "run_status": "running",
+      "grader_tail": "PASSED ../tests/test_outputs.py::test_tasks_obey_max_concurrent | PASSED ../tests/test_outputs.py::test_tasks_cancel_below_max_concurrent | PASSED ../tests/test_outputs.py::test_tasks_cancel_at_max_concurrent | PASSED ../tests/test_outputs.py::test_tasks_cance"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{"instance_id": "pallets__flask-5014", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 33, "diff_lines": 31}
+{"instance_id": "pytest-dev__pytest-10051", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 22, "diff_lines": 52}
+{"instance_id": "pytest-dev__pytest-10081", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 18, "diff_lines": 48}
+{"instance_id": "pytest-dev__pytest-10356", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 60, "diff_lines": 56}
+{"instance_id": "django__django-15731", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": false, "steps": 34, "diff_lines": 52}
+{"instance_id": "django__django-15741", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 60, "diff_lines": 13}
+{"instance_id": "pytest-dev__pytest-7571", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 0, "diff_lines": 83}
+{"instance_id": "pytest-dev__pytest-5262", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": false, "steps": 0, "diff_lines": 45}
+{"instance_id": "pytest-dev__pytest-7324", "model_name_or_path": "DataAgent+gcp/google/gemini-4-neon", "resolved": true, "steps": 51, "diff_lines": 49}

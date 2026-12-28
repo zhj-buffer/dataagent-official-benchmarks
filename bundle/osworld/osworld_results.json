@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-12-27T15:51:19Z",
+  "benchmark": "HKU/Salesforce OSWorld (official evaluation_examples os + vs_code)",
+  "model": "gcp/google/gemini-4-neon",
+  "summary": {
+    "total": 6,
+    "passed": 6,
+    "success_rate_pct": 100.0
+  },
+  "results": [
+    {
+      "task": "os/23393935-50c7-4a86-aeea-2b78fd089c5c.json",
+      "category": "os",
+      "pass": true,
+      "detail": "OK 4",
+      "steps": 5,
+      "execs": 4,
+      "ms": 39829
+    },
+    {
+      "task": "os/5812b315-e7bd-4265-b51f-863c02174c28.json",
+      "category": "os",
+      "pass": true,
+      "detail": "user_exists=True, sshd_chroot=True",
+      "steps": 14,
+      "execs": 13,
+      "ms": 125063
+    },
+    {
+      "task": "vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951.json",
+      "category": "vs_code",
+      "pass": true,
+      "detail": "text_match=True len=637/637",
+      "steps": 5,
+      "execs": 4,
+      "ms": 28572
+    },
+    {
+      "task": "vs_code/276cc624-87ea-4f08-ab93-f770e3790175.json",
+      "category": "vs_code",
+      "pass": true,
+      "detail": "settings.json matched {'editor.wordWrapColumn': 50}",
+      "steps": 5,
+      "execs": 4,
+      "ms": 28811
+    },
+    {
+      "task": "vs_code/70745df8-f2f5-42bd-8074-fbc10334fcc5.json",
+      "category": "vs_code",
+      "pass": true,
+      "detail": "settings.json matched {'files.autoSave': 'afterDelay', 'files.autoSaveDelay': 500}",
+      "steps": 5,
+      "execs": 4,
+      "ms": 27535
+    },
+    {
+      "task": "vs_code/6ed0a554-cbee-4b44-84ea-fd6c042f4fe1.json",
+      "category": "vs_code",
+      "pass": true,
+      "detail": "settings.json matched {'folders': [{'path': 'project'}, {'path': 'data1'}, {'path': 'data2'}]}",
+      "steps": 6,
+      "execs": 5,
+      "ms": 43602
+    }
+  ]
+}
